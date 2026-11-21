@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>«La política hacia Cuba nunca se ha decidido en Miami, sino en Washington»</title>
+      <description>Rebelión · Cuba — https://rebelion.org/la-politica-hacia-cuba-nunca-se-ha-decidido-en-miami-sino-en-washington/</description>
+      <link>https://rebelion.org/la-politica-hacia-cuba-nunca-se-ha-decidido-en-miami-sino-en-washington/</link>
+      <guid isPermaLink="false">9b2f0a5865a0eac2</guid>
+      <pubDate>Sat, 21 Nov 2026 19:39:37 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/9b2f0a5865a0eac2.mp3" length="5478192" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>«La composición de la ANPP no es un espejo de la sociedad cubana actual»</title>
       <description>Rebelión · Cuba — https://rebelion.org/la-composicion-de-la-anpp-no-es-un-espejo-de-la-sociedad-cubana-actual/</description>
       <link>https://rebelion.org/la-composicion-de-la-anpp-no-es-un-espejo-de-la-sociedad-cubana-actual/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">edc397023f29becc</guid>
       <pubDate>Sat, 24 Oct 2026 16:18:29 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/edc397023f29becc.mp3" length="4428576" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Conciencia de la revolución y revolución de la conciencia</title>
-      <description>Rebelión · Cuba — https://rebelion.org/conciencia-de-la-revolucion-y-revolucion-de-la-conciencia/</description>
-      <link>https://rebelion.org/conciencia-de-la-revolucion-y-revolucion-de-la-conciencia/</link>
-      <guid isPermaLink="false">eac3007dab4474ab</guid>
-      <pubDate>Sat, 24 Oct 2026 16:17:10 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/eac3007dab4474ab.mp3" length="3212352" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
