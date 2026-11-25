@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Las 176 medidas: entre la ruptura del centralismo y las rémoras de la transición</title>
+      <description>Rebelión · Cuba — https://rebelion.org/las-176-medidas-entre-la-ruptura-del-centralismo-y-las-remoras-de-la-transicion/</description>
+      <link>https://rebelion.org/las-176-medidas-entre-la-ruptura-del-centralismo-y-las-remoras-de-la-transicion/</link>
+      <guid isPermaLink="false">503cc64a418f7999</guid>
+      <pubDate>Wed, 25 Nov 2026 21:58:21 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/503cc64a418f7999.mp3" length="6738192" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El pasado viaje humano de Fidel y su tránsito de eternidad y siemprevida</title>
       <description>Rebelión · Cuba — https://rebelion.org/el-pasado-viaje-humano-de-fidel-y-su-transito-de-eternidad-y-siemprevida/</description>
       <link>https://rebelion.org/el-pasado-viaje-humano-de-fidel-y-su-transito-de-eternidad-y-siemprevida/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">de73e4cf0ffe9c9b</guid>
       <pubDate>Sat, 24 Oct 2026 16:19:47 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/de73e4cf0ffe9c9b.mp3" length="2383488" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>A 50 años del atentado contra el vuelo 455 de Cubana de Aviación, Cuba recuerda a las 73 víctimas del terrorismo</title>
-      <description>Rebelión · Cuba — https://rebelion.org/a-50-anos-del-atentado-contra-el-vuelo-455-de-cubana-de-aviacion-cuba-recuerda-a-las-73-victimas-del-terrorismo/</description>
-      <link>https://rebelion.org/a-50-anos-del-atentado-contra-el-vuelo-455-de-cubana-de-aviacion-cuba-recuerda-a-las-73-victimas-del-terrorismo/</link>
-      <guid isPermaLink="false">62298b2e2280c973</guid>
-      <pubDate>Sat, 24 Oct 2026 16:18:59 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/62298b2e2280c973.mp3" length="2891088" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
