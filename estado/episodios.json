@@ -1,5 +1,14 @@
 [
   {
+    "id": "a9b58bd6e966d370",
+    "titulo": "A los 97 años fallece Delio Gómez Ochoa, el comandante cubano que luchó por la liberación de República Dominicana",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/a-los-97-anos-fallece-delio-gomez-ochoa-el-comandante-cubano-que-lucho-por-la-liberacion-de-republica-dominicana/",
+    "archivo": "a9b58bd6e966d370.mp3",
+    "bytes": 3464208,
+    "timestamp": 1796093707
+  },
+  {
     "id": "503cc64a418f7999",
     "titulo": "Las 176 medidas: entre la ruptura del centralismo y las rémoras de la transición",
     "fuente": "Rebelión · Cuba",
@@ -169,14 +178,5 @@
     "archivo": "b95e9e38947cb621.mp3",
     "bytes": 7184736,
     "timestamp": 1792858901
-  },
-  {
-    "id": "de73e4cf0ffe9c9b",
-    "titulo": "La resistencia del Gobierno y el pueblo de Cuba es baluarte mundial contra la barbarie",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/la-resistencia-del-gobierno-y-el-pueblo-de-cuba-es-baluarte-mundial-contra-la-barbarie/",
-    "archivo": "de73e4cf0ffe9c9b.mp3",
-    "bytes": 2383488,
-    "timestamp": 1792858787
   }
 ]
