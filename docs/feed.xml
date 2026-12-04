@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>La asfixia con válvula (2)</title>
+      <description>Rebelión · Cuba — https://rebelion.org/la-asfixia-con-valvula-2/</description>
+      <link>https://rebelion.org/la-asfixia-con-valvula-2/</link>
+      <guid isPermaLink="false">f31adb2c33d4a558</guid>
+      <pubDate>Fri, 04 Dec 2026 21:10:34 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/f31adb2c33d4a558.mp3" length="11296368" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La asfixia con válvula (1)</title>
       <description>Rebelión · Cuba — https://rebelion.org/la-asfixia-con-valvula-1/</description>
       <link>https://rebelion.org/la-asfixia-con-valvula-1/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">c2f9c3e70f5ce777</guid>
       <pubDate>Sat, 24 Oct 2026 16:23:21 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/c2f9c3e70f5ce777.mp3" length="2518416" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>«La Alianza de los Estados del Sahel sigue el mismo camino que Cuba»</title>
-      <description>Rebelión · Cuba — https://rebelion.org/la-alianza-de-los-estados-del-sahel-sigue-el-mismo-camino-que-cuba/</description>
-      <link>https://rebelion.org/la-alianza-de-los-estados-del-sahel-sigue-el-mismo-camino-que-cuba/</link>
-      <guid isPermaLink="false">df21155e9fb229d9</guid>
-      <pubDate>Sat, 24 Oct 2026 16:22:18 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/df21155e9fb229d9.mp3" length="2172672" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
