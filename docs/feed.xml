@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Bloqueo y bombardeo mediático contra Cuba</title>
+      <description>Rebelión · Cuba — https://rebelion.org/bloqueo-y-bombardeo-mediatico-contra-cuba/</description>
+      <link>https://rebelion.org/bloqueo-y-bombardeo-mediatico-contra-cuba/</link>
+      <guid isPermaLink="false">84c29320fff0d7b9</guid>
+      <pubDate>Sat, 05 Dec 2026 20:48:11 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/84c29320fff0d7b9.mp3" length="1407456" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La asfixia con válvula (2)</title>
       <description>Rebelión · Cuba — https://rebelion.org/la-asfixia-con-valvula-2/</description>
       <link>https://rebelion.org/la-asfixia-con-valvula-2/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">cdaff47c4291a46c</guid>
       <pubDate>Tue, 27 Oct 2026 18:10:53 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/cdaff47c4291a46c.mp3" length="2181744" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Raúl</title>
-      <description>Rebelión · Cuba — https://rebelion.org/raul/</description>
-      <link>https://rebelion.org/raul/</link>
-      <guid isPermaLink="false">c2f9c3e70f5ce777</guid>
-      <pubDate>Sat, 24 Oct 2026 16:23:21 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/c2f9c3e70f5ce777.mp3" length="2518416" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
