@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>La amenaza como método: Cuba y la ley del más fuerte</title>
+      <description>Rebelión · Cuba — https://rebelion.org/la-amenaza-como-metodo-cuba-y-la-ley-del-mas-fuerte/</description>
+      <link>https://rebelion.org/la-amenaza-como-metodo-cuba-y-la-ley-del-mas-fuerte/</link>
+      <guid isPermaLink="false">c2ad09c307081103</guid>
+      <pubDate>Fri, 11 Dec 2026 06:03:21 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/c2ad09c307081103.mp3" length="3397968" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La última provocación pirata, un trumpista confeso viola el espacio aéreo cubano (I)</title>
       <description>Rebelión · Cuba — https://rebelion.org/la-ultima-provocacion-pirata-un-trumpista-confeso-viola-el-espacio-aereo-cubano-i/</description>
       <link>https://rebelion.org/la-ultima-provocacion-pirata-un-trumpista-confeso-viola-el-espacio-aereo-cubano-i/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">68cd965480898eb0</guid>
       <pubDate>Thu, 29 Oct 2026 18:36:14 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/68cd965480898eb0.mp3" length="1345248" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Van contra Cuba… y contra la humanidad</title>
-      <description>Rebelión · Cuba — https://rebelion.org/van-contra-cuba-y-contra-la-humanidad/</description>
-      <link>https://rebelion.org/van-contra-cuba-y-contra-la-humanidad/</link>
-      <guid isPermaLink="false">66121063cb236b45</guid>
-      <pubDate>Wed, 28 Oct 2026 18:26:11 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/66121063cb236b45.mp3" length="2120976" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
