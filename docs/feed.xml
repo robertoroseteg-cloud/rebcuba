@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Naza y el peligro para Cuba</title>
+      <description>Rebelión · Cuba — https://rebelion.org/pensamiento-critico-naza-y-el-peligro-para-cuba/</description>
+      <link>https://rebelion.org/pensamiento-critico-naza-y-el-peligro-para-cuba/</link>
+      <guid isPermaLink="false">49ace861a7ce7ca2</guid>
+      <pubDate>Tue, 15 Dec 2026 10:15:26 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/49ace861a7ce7ca2.mp3" length="2812464" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La amenaza como método: Cuba y la ley del más fuerte</title>
       <description>Rebelión · Cuba — https://rebelion.org/la-amenaza-como-metodo-cuba-y-la-ley-del-mas-fuerte/</description>
       <link>https://rebelion.org/la-amenaza-como-metodo-cuba-y-la-ley-del-mas-fuerte/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">b4aa638bbf21e61f</guid>
       <pubDate>Fri, 30 Oct 2026 18:12:10 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/b4aa638bbf21e61f.mp3" length="13386096" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La hora de Cuba en Naciones Unidas</title>
-      <description>Rebelión · Cuba — https://rebelion.org/la-hora-de-cuba-en-naciones-unidas/</description>
-      <link>https://rebelion.org/la-hora-de-cuba-en-naciones-unidas/</link>
-      <guid isPermaLink="false">68cd965480898eb0</guid>
-      <pubDate>Thu, 29 Oct 2026 18:36:14 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/68cd965480898eb0.mp3" length="1345248" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
