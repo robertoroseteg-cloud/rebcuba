@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Cuba bajo amenaza</title>
+      <description>Rebelión · Cuba — https://rebelion.org/cuba-bajo-amenaza/</description>
+      <link>https://rebelion.org/cuba-bajo-amenaza/</link>
+      <guid isPermaLink="false">15fcc0e57786f689</guid>
+      <pubDate>Fri, 18 Dec 2026 17:53:50 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/15fcc0e57786f689.mp3" length="3217680" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>La última provocación pirata, un trumpista confeso viola el espacio aéreo (II)</title>
+      <description>Rebelión · Cuba — https://rebelion.org/la-ultima-provocacion-pirata-un-trumpista-confeso-viola-el-espacio-aereo-ii/</description>
+      <link>https://rebelion.org/la-ultima-provocacion-pirata-un-trumpista-confeso-viola-el-espacio-aereo-ii/</link>
+      <guid isPermaLink="false">0721dbc7a345436b</guid>
+      <pubDate>Fri, 18 Dec 2026 17:52:02 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/0721dbc7a345436b.mp3" length="7253424" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La «Operación Cubastroika»: el plan de Trump para quedarse con la economía cubana</title>
       <description>Rebelión · Cuba — https://rebelion.org/la-operacion-cubastroika-el-plan-de-trump-para-quedarse-con-la-economia-cubana/</description>
       <link>https://rebelion.org/la-operacion-cubastroika-el-plan-de-trump-para-quedarse-con-la-economia-cubana/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">0fcd169a226c72a6</guid>
       <pubDate>Mon, 02 Nov 2026 21:52:02 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/0fcd169a226c72a6.mp3" length="1588320" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La impronta de Fidel Castro en la gestión pública en la sociedad cubana</title>
-      <description>Rebelión · Cuba — https://rebelion.org/la-impronta-de-fidel-castro-en-la-gestion-publica-en-la-sociedad-cubana/</description>
-      <link>https://rebelion.org/la-impronta-de-fidel-castro-en-la-gestion-publica-en-la-sociedad-cubana/</link>
-      <guid isPermaLink="false">b04aff003a958f2c</guid>
-      <pubDate>Sat, 31 Oct 2026 17:23:45 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/b04aff003a958f2c.mp3" length="5194224" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Cuba ante la razón genocida (Parte I)</title>
-      <description>Rebelión · Cuba — https://rebelion.org/cuba-ante-la-razon-genocida-parte-i/</description>
-      <link>https://rebelion.org/cuba-ante-la-razon-genocida-parte-i/</link>
-      <guid isPermaLink="false">377ccbbd2c911400</guid>
-      <pubDate>Sat, 31 Oct 2026 17:22:12 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/377ccbbd2c911400.mp3" length="9960912" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
