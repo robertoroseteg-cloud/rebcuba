@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>África y Cuba: relaciones históricas, políticas y humanas</title>
+      <description>Rebelión · Cuba — https://rebelion.org/africa-y-cuba-relaciones-historicas-politicas-y-humanas/</description>
+      <link>https://rebelion.org/africa-y-cuba-relaciones-historicas-politicas-y-humanas/</link>
+      <guid isPermaLink="false">3eef55a335374114</guid>
+      <pubDate>Sat, 19 Dec 2026 17:14:50 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/3eef55a335374114.mp3" length="1953216" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Cuba bajo amenaza</title>
       <description>Rebelión · Cuba — https://rebelion.org/cuba-bajo-amenaza/</description>
       <link>https://rebelion.org/cuba-bajo-amenaza/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">be71bbe5d184076f</guid>
       <pubDate>Mon, 02 Nov 2026 21:52:11 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/be71bbe5d184076f.mp3" length="1343952" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>De la última broma macabra de Trump a la inmediata tarea de Marcos Rubio</title>
-      <description>Rebelión · Cuba — https://rebelion.org/de-la-ultima-broma-macabra-de-trump-a-la-inmediata-tarea-de-marcos-rubio/</description>
-      <link>https://rebelion.org/de-la-ultima-broma-macabra-de-trump-a-la-inmediata-tarea-de-marcos-rubio/</link>
-      <guid isPermaLink="false">0fcd169a226c72a6</guid>
-      <pubDate>Mon, 02 Nov 2026 21:52:02 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/0fcd169a226c72a6.mp3" length="1588320" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,14 @@
 [
   {
+    "id": "3eef55a335374114",
+    "titulo": "África y Cuba: relaciones históricas, políticas y humanas",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/africa-y-cuba-relaciones-historicas-politicas-y-humanas/",
+    "archivo": "3eef55a335374114.mp3",
+    "bytes": 1953216,
+    "timestamp": 1797700490
+  },
+  {
     "id": "15fcc0e57786f689",
     "titulo": "Cuba bajo amenaza",
     "fuente": "Rebelión · Cuba",
@@ -169,14 +178,5 @@
     "archivo": "be71bbe5d184076f.mp3",
     "bytes": 1343952,
     "timestamp": 1793656331
-  },
-  {
-    "id": "0fcd169a226c72a6",
-    "titulo": "De la última broma macabra de Trump a la inmediata tarea de Marcos Rubio",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/de-la-ultima-broma-macabra-de-trump-a-la-inmediata-tarea-de-marcos-rubio/",
-    "archivo": "0fcd169a226c72a6.mp3",
-    "bytes": 1588320,
-    "timestamp": 1793656322
   }
 ]
