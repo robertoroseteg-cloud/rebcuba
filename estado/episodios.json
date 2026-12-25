@@ -1,5 +1,23 @@
 [
   {
+    "id": "305d696401c33c71",
+    "titulo": "¿Invadirá militarmente Estados Unidos a Cuba?",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/invadira-militarmente-estados-unidos-a-cuba/",
+    "archivo": "305d696401c33c71.mp3",
+    "bytes": 5040720,
+    "timestamp": 1798225005
+  },
+  {
+    "id": "9cd8ac9933252462",
+    "titulo": "Estados Unidos no debe atacar Cuba",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/estados-unidos-no-debe-atacar-cuba/",
+    "archivo": "9cd8ac9933252462.mp3",
+    "bytes": 2504592,
+    "timestamp": 1798224931
+  },
+  {
     "id": "3eef55a335374114",
     "titulo": "África y Cuba: relaciones históricas, políticas y humanas",
     "fuente": "Rebelión · Cuba",
@@ -160,23 +178,5 @@
     "archivo": "2203774498942a30.mp3",
     "bytes": 11257776,
     "timestamp": 1793994161
-  },
-  {
-    "id": "b7e87eb0cc17b929",
-    "titulo": "Nuestra humanidad común no puede tolerar el estrangulamiento del pueblo cubano",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/nuestra-humanidad-comun-no-puede-tolerar-el-estrangulamiento-del-pueblo-cubano/",
-    "archivo": "b7e87eb0cc17b929.mp3",
-    "bytes": 2126592,
-    "timestamp": 1793735017
-  },
-  {
-    "id": "be71bbe5d184076f",
-    "titulo": "Lo que esconde el cartel de la embajada estadounidense",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/lo-que-esconde-el-cartel-de-la-embajada-estadounidense/",
-    "archivo": "be71bbe5d184076f.mp3",
-    "bytes": 1343952,
-    "timestamp": 1793656331
   }
 ]

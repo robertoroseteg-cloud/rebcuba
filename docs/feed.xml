@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>¿Invadirá militarmente Estados Unidos a Cuba?</title>
+      <description>Rebelión · Cuba — https://rebelion.org/invadira-militarmente-estados-unidos-a-cuba/</description>
+      <link>https://rebelion.org/invadira-militarmente-estados-unidos-a-cuba/</link>
+      <guid isPermaLink="false">305d696401c33c71</guid>
+      <pubDate>Fri, 25 Dec 2026 18:56:45 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/305d696401c33c71.mp3" length="5040720" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Estados Unidos no debe atacar Cuba</title>
+      <description>Rebelión · Cuba — https://rebelion.org/estados-unidos-no-debe-atacar-cuba/</description>
+      <link>https://rebelion.org/estados-unidos-no-debe-atacar-cuba/</link>
+      <guid isPermaLink="false">9cd8ac9933252462</guid>
+      <pubDate>Fri, 25 Dec 2026 18:55:31 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/9cd8ac9933252462.mp3" length="2504592" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>África y Cuba: relaciones históricas, políticas y humanas</title>
       <description>Rebelión · Cuba — https://rebelion.org/africa-y-cuba-relaciones-historicas-politicas-y-humanas/</description>
       <link>https://rebelion.org/africa-y-cuba-relaciones-historicas-politicas-y-humanas/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">2203774498942a30</guid>
       <pubDate>Fri, 06 Nov 2026 19:42:41 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/2203774498942a30.mp3" length="11257776" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Nuestra humanidad común no puede tolerar el estrangulamiento del pueblo cubano</title>
-      <description>Rebelión · Cuba — https://rebelion.org/nuestra-humanidad-comun-no-puede-tolerar-el-estrangulamiento-del-pueblo-cubano/</description>
-      <link>https://rebelion.org/nuestra-humanidad-comun-no-puede-tolerar-el-estrangulamiento-del-pueblo-cubano/</link>
-      <guid isPermaLink="false">b7e87eb0cc17b929</guid>
-      <pubDate>Tue, 03 Nov 2026 19:43:37 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/b7e87eb0cc17b929.mp3" length="2126592" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Lo que esconde el cartel de la embajada estadounidense</title>
-      <description>Rebelión · Cuba — https://rebelion.org/lo-que-esconde-el-cartel-de-la-embajada-estadounidense/</description>
-      <link>https://rebelion.org/lo-que-esconde-el-cartel-de-la-embajada-estadounidense/</link>
-      <guid isPermaLink="false">be71bbe5d184076f</guid>
-      <pubDate>Mon, 02 Nov 2026 21:52:11 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/be71bbe5d184076f.mp3" length="1343952" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
