@@ -1,5 +1,23 @@
 [
   {
+    "id": "8e3532e36b3e8814",
+    "titulo": "El asedio total contra Cuba",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/el-asedio-total-contra-cuba/",
+    "archivo": "8e3532e36b3e8814.mp3",
+    "bytes": 2812752,
+    "timestamp": 1798307410
+  },
+  {
+    "id": "46ffbf8c10573c16",
+    "titulo": "Autocríticas urgentes: La deuda de solidaridad que tenemos con Cuba",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/autocriticas-urgentes-la-deuda-de-solidaridad-que-tenemos-con-cuba/",
+    "archivo": "46ffbf8c10573c16.mp3",
+    "bytes": 4391856,
+    "timestamp": 1798307355
+  },
+  {
     "id": "305d696401c33c71",
     "titulo": "¿Invadirá militarmente Estados Unidos a Cuba?",
     "fuente": "Rebelión · Cuba",
@@ -160,23 +178,5 @@
     "archivo": "2c93f6718449534b.mp3",
     "bytes": 1973088,
     "timestamp": 1794263846
-  },
-  {
-    "id": "7af2fb4b475943f6",
-    "titulo": "Cuba ante la razón genocida (Parte II)",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/cuba-ante-la-razon-genocida-parte-ii/",
-    "archivo": "7af2fb4b475943f6.mp3",
-    "bytes": 15233040,
-    "timestamp": 1794074074
-  },
-  {
-    "id": "2203774498942a30",
-    "titulo": "Cuando la sanidad cubana humillaba a Estados Unidos",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/cuando-la-sanidad-cubana-humillaba-a-estados-unidos/",
-    "archivo": "2203774498942a30.mp3",
-    "bytes": 11257776,
-    "timestamp": 1793994161
   }
 ]

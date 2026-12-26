@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>El asedio total contra Cuba</title>
+      <description>Rebelión · Cuba — https://rebelion.org/el-asedio-total-contra-cuba/</description>
+      <link>https://rebelion.org/el-asedio-total-contra-cuba/</link>
+      <guid isPermaLink="false">8e3532e36b3e8814</guid>
+      <pubDate>Sat, 26 Dec 2026 17:50:10 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/8e3532e36b3e8814.mp3" length="2812752" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Autocríticas urgentes: La deuda de solidaridad que tenemos con Cuba</title>
+      <description>Rebelión · Cuba — https://rebelion.org/autocriticas-urgentes-la-deuda-de-solidaridad-que-tenemos-con-cuba/</description>
+      <link>https://rebelion.org/autocriticas-urgentes-la-deuda-de-solidaridad-que-tenemos-con-cuba/</link>
+      <guid isPermaLink="false">46ffbf8c10573c16</guid>
+      <pubDate>Sat, 26 Dec 2026 17:49:15 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/46ffbf8c10573c16.mp3" length="4391856" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>¿Invadirá militarmente Estados Unidos a Cuba?</title>
       <description>Rebelión · Cuba — https://rebelion.org/invadira-militarmente-estados-unidos-a-cuba/</description>
       <link>https://rebelion.org/invadira-militarmente-estados-unidos-a-cuba/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">2c93f6718449534b</guid>
       <pubDate>Mon, 09 Nov 2026 22:37:26 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/2c93f6718449534b.mp3" length="1973088" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Cuba ante la razón genocida (Parte II)</title>
-      <description>Rebelión · Cuba — https://rebelion.org/cuba-ante-la-razon-genocida-parte-ii/</description>
-      <link>https://rebelion.org/cuba-ante-la-razon-genocida-parte-ii/</link>
-      <guid isPermaLink="false">7af2fb4b475943f6</guid>
-      <pubDate>Sat, 07 Nov 2026 17:54:34 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/7af2fb4b475943f6.mp3" length="15233040" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Cuando la sanidad cubana humillaba a Estados Unidos</title>
-      <description>Rebelión · Cuba — https://rebelion.org/cuando-la-sanidad-cubana-humillaba-a-estados-unidos/</description>
-      <link>https://rebelion.org/cuando-la-sanidad-cubana-humillaba-a-estados-unidos/</link>
-      <guid isPermaLink="false">2203774498942a30</guid>
-      <pubDate>Fri, 06 Nov 2026 19:42:41 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcuba/episodios/2203774498942a30.mp3" length="11257776" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
