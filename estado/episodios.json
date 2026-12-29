@@ -1,5 +1,41 @@
 [
   {
+    "id": "73f2503e3b23d84e",
+    "titulo": "Solidaridad con Cuba. ¡Fuera las garras imperialistas de la patria de Martí!",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/solidaridad-con-cuba-fuera-las-garras-imperialistas-de-la-patria-de-marti/",
+    "archivo": "73f2503e3b23d84e.mp3",
+    "bytes": 1297152,
+    "timestamp": 1798575783
+  },
+  {
+    "id": "3ea83ee50e377bef",
+    "titulo": "Ataque a Cuba: una agresión que el mundo habrá de responder",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/ataque-a-cuba-una-agresion-que-el-mundo-habra-de-responder/",
+    "archivo": "3ea83ee50e377bef.mp3",
+    "bytes": 886608,
+    "timestamp": 1798575764
+  },
+  {
+    "id": "0ebd81be724a3ef5",
+    "titulo": "Washington bombardea puerto de La Habana y desnuda su historial de crímenes",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/washington-bombardea-la-habana-y-desnuda-su-historial-de-crimenes/",
+    "archivo": "0ebd81be724a3ef5.mp3",
+    "bytes": 1838592,
+    "timestamp": 1798575725
+  },
+  {
+    "id": "3c6b0309b5308759",
+    "titulo": "Estados Unidos ataca a Cuba: por qué Trump quiere poner a la isla de rodillas",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/estados-unidos-ataca-a-cuba-por-que-trump-quiere-poner-a-la-isla-de-rodillas/",
+    "archivo": "3c6b0309b5308759.mp3",
+    "bytes": 4662720,
+    "timestamp": 1798575657
+  },
+  {
     "id": "2fcf91624b6eda51",
     "titulo": "Los gobiernos europeos son cómplices y criminales del ataque a Cuba",
     "fuente": "Rebelión · Cuba",
@@ -142,41 +178,5 @@
     "archivo": "4416f5be35bf576a.mp3",
     "bytes": 2473344,
     "timestamp": 1797455950
-  },
-  {
-    "id": "49ace861a7ce7ca2",
-    "titulo": "Naza y el peligro para Cuba",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/pensamiento-critico-naza-y-el-peligro-para-cuba/",
-    "archivo": "49ace861a7ce7ca2.mp3",
-    "bytes": 2812464,
-    "timestamp": 1797329726
-  },
-  {
-    "id": "c2ad09c307081103",
-    "titulo": "La amenaza como método: Cuba y la ley del más fuerte",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/la-amenaza-como-metodo-cuba-y-la-ley-del-mas-fuerte/",
-    "archivo": "c2ad09c307081103.mp3",
-    "bytes": 3397968,
-    "timestamp": 1796969001
-  },
-  {
-    "id": "8d34b8e21f7ae1c7",
-    "titulo": "La última provocación pirata, un trumpista confeso viola el espacio aéreo cubano (I)",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/la-ultima-provocacion-pirata-un-trumpista-confeso-viola-el-espacio-aereo-cubano-i/",
-    "archivo": "8d34b8e21f7ae1c7.mp3",
-    "bytes": 2632032,
-    "timestamp": 1796773368
-  },
-  {
-    "id": "84c29320fff0d7b9",
-    "titulo": "Bloqueo y bombardeo mediático contra Cuba",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/bloqueo-y-bombardeo-mediatico-contra-cuba/",
-    "archivo": "84c29320fff0d7b9.mp3",
-    "bytes": 1407456,
-    "timestamp": 1796503691
   }
 ]
