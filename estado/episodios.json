@@ -1,5 +1,59 @@
 [
   {
+    "id": "818c69dd8b36af18",
+    "titulo": "Entre el bombardeo a Cuba y nosotros hay una cosa personal",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/905033-2/",
+    "archivo": "818c69dd8b36af18.mp3",
+    "bytes": 3344544,
+    "timestamp": 1798748085
+  },
+  {
+    "id": "737ee525d8fde659",
+    "titulo": "Apuntes desde la perspectiva jurídica internacional ante el ataque aéreo de EE.UU. contra Cuba",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/apuntes-desde-la-perspectiva-juridica-internacional-ante-el-ataque-aereo-de-ee-uu-contra-cuba/",
+    "archivo": "737ee525d8fde659.mp3",
+    "bytes": 6394752,
+    "timestamp": 1798747969
+  },
+  {
+    "id": "802aadde45563af7",
+    "titulo": "La estrategia del papel mojado para Cuba",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/la-estrategia-del-papel-mojado-para-cuba/",
+    "archivo": "802aadde45563af7.mp3",
+    "bytes": 2578320,
+    "timestamp": 1798747775
+  },
+  {
+    "id": "28b73a50e45668bc",
+    "titulo": "Cuba y Nuestra América: bombardeada",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/cuba-y-nuestra-america-bombardeada/",
+    "archivo": "28b73a50e45668bc.mp3",
+    "bytes": 3630528,
+    "timestamp": 1798747734
+  },
+  {
+    "id": "2702a0200419339e",
+    "titulo": "El imperio de la mentira morirá matando",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/el-imperio-de-la-mentira-morira-matando/",
+    "archivo": "2702a0200419339e.mp3",
+    "bytes": 2886336,
+    "timestamp": 1798747647
+  },
+  {
+    "id": "be22daf98b329b4a",
+    "titulo": "Bombas afuera, carpas adentro de EE.UU.",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/bombas-afuera-carpas-adentro-de-ee-uu/",
+    "archivo": "be22daf98b329b4a.mp3",
+    "bytes": 3383856,
+    "timestamp": 1798747568
+  },
+  {
     "id": "73f2503e3b23d84e",
     "titulo": "Solidaridad con Cuba. ¡Fuera las garras imperialistas de la patria de Martí!",
     "fuente": "Rebelión · Cuba",
@@ -124,59 +178,5 @@
     "archivo": "46ffbf8c10573c16.mp3",
     "bytes": 4391856,
     "timestamp": 1798307355
-  },
-  {
-    "id": "305d696401c33c71",
-    "titulo": "¿Invadirá militarmente Estados Unidos a Cuba?",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/invadira-militarmente-estados-unidos-a-cuba/",
-    "archivo": "305d696401c33c71.mp3",
-    "bytes": 5040720,
-    "timestamp": 1798225005
-  },
-  {
-    "id": "9cd8ac9933252462",
-    "titulo": "Estados Unidos no debe atacar Cuba",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/estados-unidos-no-debe-atacar-cuba/",
-    "archivo": "9cd8ac9933252462.mp3",
-    "bytes": 2504592,
-    "timestamp": 1798224931
-  },
-  {
-    "id": "3eef55a335374114",
-    "titulo": "África y Cuba: relaciones históricas, políticas y humanas",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/africa-y-cuba-relaciones-historicas-politicas-y-humanas/",
-    "archivo": "3eef55a335374114.mp3",
-    "bytes": 1953216,
-    "timestamp": 1797700490
-  },
-  {
-    "id": "15fcc0e57786f689",
-    "titulo": "Cuba bajo amenaza",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/cuba-bajo-amenaza/",
-    "archivo": "15fcc0e57786f689.mp3",
-    "bytes": 3217680,
-    "timestamp": 1797616430
-  },
-  {
-    "id": "0721dbc7a345436b",
-    "titulo": "La última provocación pirata, un trumpista confeso viola el espacio aéreo (II)",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/la-ultima-provocacion-pirata-un-trumpista-confeso-viola-el-espacio-aereo-ii/",
-    "archivo": "0721dbc7a345436b.mp3",
-    "bytes": 7253424,
-    "timestamp": 1797616322
-  },
-  {
-    "id": "4416f5be35bf576a",
-    "titulo": "La «Operación Cubastroika»: el plan de Trump para quedarse con la economía cubana",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/la-operacion-cubastroika-el-plan-de-trump-para-quedarse-con-la-economia-cubana/",
-    "archivo": "4416f5be35bf576a.mp3",
-    "bytes": 2473344,
-    "timestamp": 1797455950
   }
 ]
