@@ -1,5 +1,23 @@
 [
   {
+    "id": "c81a0cab5f2f1127",
+    "titulo": "«Es inadmisible el ataque militar de Estados Unidos contra Cuba»",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/es-inadmisible-el-ataque-militar-de-estados-unidos-contra-cuba/",
+    "archivo": "c81a0cab5f2f1127.mp3",
+    "bytes": 2875680,
+    "timestamp": 1798834593
+  },
+  {
+    "id": "49b2b50d00490989",
+    "titulo": "Cuba se niega a «arrodillarse ante el imperio»",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/cuba-se-niega-a-arrodillarse-ante-el-imperio/",
+    "archivo": "49b2b50d00490989.mp3",
+    "bytes": 1553616,
+    "timestamp": 1798834575
+  },
+  {
     "id": "818c69dd8b36af18",
     "titulo": "Entre el bombardeo a Cuba y nosotros hay una cosa personal",
     "fuente": "Rebelión · Cuba",
@@ -160,23 +178,5 @@
     "archivo": "a0bebdad91d3df23.mp3",
     "bytes": 2279232,
     "timestamp": 1798498329
-  },
-  {
-    "id": "8e3532e36b3e8814",
-    "titulo": "El asedio total contra Cuba",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/el-asedio-total-contra-cuba/",
-    "archivo": "8e3532e36b3e8814.mp3",
-    "bytes": 2812752,
-    "timestamp": 1798307410
-  },
-  {
-    "id": "46ffbf8c10573c16",
-    "titulo": "Autocríticas urgentes: La deuda de solidaridad que tenemos con Cuba",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/autocriticas-urgentes-la-deuda-de-solidaridad-que-tenemos-con-cuba/",
-    "archivo": "46ffbf8c10573c16.mp3",
-    "bytes": 4391856,
-    "timestamp": 1798307355
   }
 ]
